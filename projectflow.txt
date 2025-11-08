@@ -1,3 +1,8 @@
 1.create git repo and clone it in local.
 2.create mycode.py and add code to it.(it will save a csv file to a new "data " folder)
 3. Do a git add -commit path before initialllizing dvc.
+#pip install dvc
+5.now do "dvc init" (create .dvcignore, .dvc)
+6.now do "mkdir S3" (create a new S3 directory)
+7.now do dvc remote add -d myremote S3"
+8.next "dvc add data/

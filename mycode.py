@@ -13,6 +13,7 @@ df =pd.DataFrame(data)
 
 
 data_dir = 'data'
+# create the data directory if it doesn't exist
 os.makedirs(data_dir, exist_ok=True)
 #define the file path
 file_path = os.path.join(data_dir, 'sample_data.csv')
